@@ -1,11 +1,272 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zen Noção BookStore</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <style>
+
+    .azul {
+      background-color: #25FDEF;
+      color: black;
+    }
+
+  </style>
+
 </head>
-<body>
-    
+
+<body class="azul">
+
+  <!-- inicio da navbar -->
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"> <img src="/imgs/zen_transparente.png" alt="" width="60" height="48"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/assets/sobre/index.html">Sobre</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Sessões
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Diversos</a></li>
+              <li><a class="dropdown-item" href="#">Didáticos</a></li>
+            </ul>
+          </li>
+          <!-- <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li> -->
+        </ul>
+        <!-- <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form> -->
+      </div>
+    </div>
+  </nav>
+
+  <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="#">Home</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Novidades</li>
+    </ol>
+  </nav>
+
+  <div class="container text-center mt-4">
+    <div class="row">
+      <div class="col">
+      </div>
+      <div class="col-6">
+        <img class=imagem src="/imgs/zen_azul.png" height="200" alt="logo">
+      </div>
+      <div class="col">
+      </div>
+    </div>
+
+    <div class="container mt-4 p-3">
+      <p>Bem-vindo à Zen Noção BookStore. Não prometemos elevação espiritual, apenas boas histórias, preços
+        suspeitamente acessíveis e uma filosofia simples: se é para perder a noção, que seja lendo.</p>
+    </div>
+
+
+
+    <div class="container text-center">
+      <div class="row">
+        <div class="col-2">
+
+          <select class="form-select" aria-label="Default select example">
+            <option selected>Exibir itens</option>
+            <option value="1">Um</option>
+            <option value="2">Dois</option>
+            <option value="3">Três</option>
+            <option value="3">Tudo - Zen Noção!</option>
+          </select>
+
+
+        </div>
+
+        <div class="col-8">
+
+          <div class="container">
+
+            <h1 class="text-left text-primary">Novidades</h1>
+
+            <div class="container text-center mt-4">
+              <div class="row mt-1 justify-content-evenly">
+                <div class="col mb-4">
+                  <div class="card h-100" style="width: 18rem;">
+                    <img src="https://m.media-amazon.com/images/I/812l4-TXdlL._AC_UL640_QL65_.jpg" class="card-img-top"
+                      alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Bipolar</h5>
+                      <p class="card-text">Bipolar Sem Mistérios: Do Diagnóstico a Uma Vida Melhor</p>
+                      <a class="btn btn-primary" href="/produtos/index.html" role="button">Sobre</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col mb-4">
+                  <div class="card h-100" style="width: 18rem;">
+                    <img src="https://m.media-amazon.com/images/I/71q1pDWhSvL._AC_UL640_QL65_.jpg" class="card-img-top"
+                      alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Motivação</h5>
+                      <p class="card-text">Motivação e satisfação no trabalho:: em busca do bem-estar de
+                        indivíduos e organizações</p>
+                        <a class="btn btn-primary" href="/produtos/index.html" role="button">Sobre</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col mb-4">
+                  <div class="card h-100" style="width: 18rem;">
+                    <img src="https://m.media-amazon.com/images/I/61ss+6KGNIL._AC_UL640_QL65_.jpg" class="card-img-top"
+                      alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Produtividade do Bem</h5>
+                      <p class="card-text">Produtividade do Bem - Ali Abdaal</p>
+                      <a class="btn btn-primary" href="/produtos/index.html" role="button">Sobre</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col mb-4">
+                  <div class="card h-100" style="width: 18rem;">
+                    <img src="https://m.media-amazon.com/images/I/51IMSG-qqcL._AC_UL640_QL65_.jpg" class="card-img-top"
+                      alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Storynomics</h5>
+                      <p class="card-text">Storynomics: Conecte sua marca aos seus clientes através do
+                        storytelling: Como o poder das histórias pode impulsionar seu negócio...</p>
+                        <a class="btn btn-primary" href="/produtos/index.html" role="button">Sobre</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col mb-4">
+                  <div class="card h-100" style="width: 18rem;">
+                    <img src="https://m.media-amazon.com/images/I/81-Hk3onFyL._AC_UL640_QL65_.jpg" class="card-img-top"
+                      alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Nunca Minta</h5>
+                      <p class="card-text">Contar mentira é muito feio!</p>
+                      <a class="btn btn-primary" href="/produtos/index.html" role="button">Sobre</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col mb-4">
+                  <div class="card h-100" style="width: 18rem;">
+                    <img src="https://m.media-amazon.com/images/I/71a6wBymzYL._AC_UL640_QL65_.jpg" class="card-img-top"
+                      alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Inteligência Artificial</h5>
+                      <p class="card-text">Inteligência Artificial e o Novo Superciclo de Inovação.</p>
+                      <a class="btn btn-primary" href="/produtos/index.html" role="button">Sobre</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col mb-4">
+                  <div class="card h-100" style="width: 18rem;">
+                    <img src="https://m.media-amazon.com/images/I/51TgheB19FL._AC_UL640_QL65_.jpg" class="card-img-top"
+                      alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">A coragem de não agradar</h5>
+                      <p class="card-text">A coragem de não agradar: Como a filosofia pode ajudar você a se
+                        libertar da opinião dos outros, superar suas limitações...</p>
+                        <a class="btn btn-primary" href="/produtos/index.html" role="button">Sobre</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col mb-4">
+                  <div class="card h-100" style="width: 18rem;">
+                    <img src="https://m.media-amazon.com/images/I/71TFUTvPncL._AC_UL640_QL65_.jpg" class="card-img-top"
+                      alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Como falar em público</h5>
+                      <p class="card-text">Como falar em público e encantar as pessoas...</p>
+                      <a class="btn btn-primary" href="/produtos/index.html" role="button">Sobre</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-2">
+
+          <p>Venha para a Fatec!</p>
+
+          <!-- PUBLICIDADE 1 -->
+          <div class="col mb-4">
+            <div class="card h-100" style="width: 18rem;">
+              <a href="https://vestibular.fatec.sp.gov.br/home/" target="_blank"> <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy28zS6JEhno8DmCNUC5YLmtMgkEA7SRMO4g&s"
+                  class="card-img-top" alt="..."></a>
+              <div class="card-body">
+                <h5 class="card-title">Estude na Fatec</h5>
+              </div>
+            </div>
+          </div>
+
+          <!-- PUBLICIDADE 1 -->
+          <div class="col mb-4">
+            <div class="card h-100" style="width: 18rem;">
+              <a href="https://vestibular.fatec.sp.gov.br/home/" target="_blank"> <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3JNYrEizXeOhayqOyw4uGuBGqSPDnBu6fzA&s"
+                  class="card-img-top" alt="..."></a>
+              <div class="card-body">
+                <h5 class="card-title">Estude na Fatec</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav aria-label="Page navigation example">
+        <ul class="pagination justify-content-end">
+          <li class="page-item disabled">
+            <a class="page-link">Previous</a>
+          </li>
+          <li class="page-item"><a class="page-link" href="#">1</a></li>
+          <li class="page-item"><a class="page-link" href="#">2</a></li>
+          <li class="page-item"><a class="page-link" href="#">3</a></li>
+          <li class="page-item">
+            <a class="page-link" href="#">Next</a>
+          </li>
+        </ul>
+      </nav>
+
+      <footer class="footer">
+        <div class="container mb-4 mt-4">
+          <h4 style="text-align: center;">Desenvolvido por José Augusto Zen Ferri.</h4>
+          <a href="mailto:jose.ferri@fatec.sp.gov.br">jose.ferri@fatec.sp.gov.br</a>
+          <p><a href="https://https://fatecjahu.edu.br/" target="_blank" style="text-decoration: none;">© Fatec Jahu</a>
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
 </body>
+
 </html>
